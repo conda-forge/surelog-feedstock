@@ -1,4 +1,4 @@
-{% set version = "1.92" %}
+{% set version = "1.93" %}
 
 package:
   name: surelog
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/chipsalliance/surelog/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 496f0dd10ad8635ff4c5007333f9b8de57f79c19388ed857a30953406614e369
+  sha256: 3c5fc7d0806c904e482612f9202f17509828c83f3083da888c94899549889629
   patches:
     - use-python3-string-api.patch
     - fix-cmake-package.patch
