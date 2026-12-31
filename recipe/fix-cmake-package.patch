@@ -20,9 +20,9 @@ diff --git a/CMakeLists.txt b/CMakeLists.txt
  endif()
  add_executable(surelog-bin ${PROJECT_SOURCE_DIR}/src/main.cpp)
 @@ -619,7 +619,13 @@
+   add_dependencies(surelog-mcp PrecompileIEEE)
+   install(TARGETS surelog-mcp RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
  endif()
- 
- target_link_libraries(surelog-bin PUBLIC surelog)
 -target_link_libraries(surelog PUBLIC ${ANTLR_LIBRARY})
 +if(SURELOG_USE_HOST_ANTLR)
 +  target_link_libraries(surelog PUBLIC
